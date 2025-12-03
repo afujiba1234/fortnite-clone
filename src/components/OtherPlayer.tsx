@@ -1,6 +1,5 @@
-import { useRef, useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import { RigidBody, CapsuleCollider } from "@react-three/rapier";
-import * as THREE from "three";
 
 interface OtherPlayerProps {
     id: string;
@@ -10,7 +9,7 @@ interface OtherPlayerProps {
     shield: number;
 }
 
-export function OtherPlayer({ id, position, rotation, health }: OtherPlayerProps) {
+export function OtherPlayer({ position, rotation, health }: OtherPlayerProps) {
     const [currentPosition, setCurrentPosition] = useState(position);
     const [currentRotation, setCurrentRotation] = useState(rotation);
 

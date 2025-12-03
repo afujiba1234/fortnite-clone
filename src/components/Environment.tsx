@@ -1,5 +1,4 @@
 import { RigidBody } from "@react-three/rapier";
-import { useState } from "react";
 
 function Tree({ position }: { position: [number, number, number] }) {
     // const [visible, setVisible] = useState(true);

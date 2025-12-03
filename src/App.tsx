@@ -4,7 +4,6 @@ import { Physics, RigidBody } from "@react-three/rapier";
 import { Player } from "./components/Player";
 import { BuildingSystem } from "./components/BuildingSystem";
 import { Weapon } from "./components/Weapon";
-import { Enemy } from "./components/Enemy";
 import { Map } from "./components/Map";
 import { OtherPlayer } from "./components/OtherPlayer";
 import { HUD } from "./components/HUD";
